@@ -16,3 +16,4 @@ Bu uygulama, Flutter haftalık eğitimi kapsamında geliştirilmiş bir araç ka
 ## 📸 Ekran Görüntüleri
 ![Katalog Ekranı](assets/Screenshots/katalog.png)
 ![Detay Ekranı](assets/Screenshots/detay.png)
+Flutter SDK Versiyonu: 3.22.0
